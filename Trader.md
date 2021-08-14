@@ -2,7 +2,7 @@
 
 ### Food
 * Drinking
-# Food
+* Food
 
 ### Weapons
 * Weapons
@@ -84,5 +84,3 @@ Owns weapons with special camos, colors and finishes which can NOT be found on t
 * Scopes
 * [List of available weapons](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Sammlerwaffen)
 * [List of followers](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Waffenanhänger) in progress
-
-Translated with www.DeepL.com/Translator (free version)
