@@ -1,7 +1,7 @@
 # All Infos about playing on DeadShots Zero Dawn Dayz PvE Server:
 
 ## Kategorien:
-* [Rules](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
+* [Rules](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Rules)
 * [Trader](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler) + Waffeninfos
 * [Ranks](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Rangsystem)
 * [Basebuilding](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Basebau)
