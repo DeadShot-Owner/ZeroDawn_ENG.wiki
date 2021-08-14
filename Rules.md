@@ -78,6 +78,3 @@ Who disturbs the others at the Trader by listening to music and continues to lis
 * per player 1x Gunwall
 * per player 4 decorative items
 * per player 1 tent
-
-
-Translated with www.DeepL.com/Translator (free version)
