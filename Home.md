@@ -4,7 +4,7 @@
 * [Rules](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Rules)
 * [Trader](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Trader) + Weapon Info
 * [Ranks](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Ranks)
-* [Basebuilding](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Basebau)
+* [Basebuilding](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/SimpleBase)
 * [Radioactive Zone](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktive-Zone)
 * [Missions](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Mutant City](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Mutanten-Stadt)
