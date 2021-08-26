@@ -14,7 +14,8 @@
 * 15 nails
 ***
 **SIMPLE WINDOW KIT:** 
-10 planks and 2 metal hinges
+* 10 planks
+* 2 metal hinges
 ***
 **SIMPLE DOOR KIT:** 
 * 10 planks
