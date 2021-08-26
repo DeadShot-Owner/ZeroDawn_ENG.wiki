@@ -5,9 +5,14 @@
 
 
 # CRAFTING:
-**SIMPLE WALL KIT:** 10 planks and 30 nails.
-
-**SIMPLE HALF WALL KIT:** 5 planks and 15 nails.
+**SIMPLE WALL KIT:**
+* 10 planks
+* 30 nails
+***
+**SIMPLE HALF WALL KIT:** 
+* 5 planks
+* 15 nails
+***
 
 **SIMPLE WINDOW KIT:** 10 planks and 2 metal hinges.
 
