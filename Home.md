@@ -8,6 +8,7 @@
 * [Radioactive Zone](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Radioactive-Zone)
 * [Missions](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Missions)
 * Mutant City (currently deactivated)
+* Prison Island (active)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Crafting)
 * [Food](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Food)
 * [Cars](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Cars)
