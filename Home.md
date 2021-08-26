@@ -9,7 +9,7 @@
 * [Missions](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen)
 * [Mutant City](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Mutanten-Stadt)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Herstellung)
-* [Food](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Nahrung)
+* [Food](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Food)
 * [Cars](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
 * [Helicopter](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Helikopter)
 * [Own Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Eigene-Modifikationen) 
