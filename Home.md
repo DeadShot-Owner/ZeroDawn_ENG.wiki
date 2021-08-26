@@ -13,6 +13,6 @@
 * [Cars](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Cars)
 * [Helicopter](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Helicopters)
 * [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Custom-Items) 
-* [known Issues]()
+* [Known Issues](https://github.com/DeadShot-Owner/ZeroDawn_ENG/wiki/Known-Issues)
 
 ![](https://www.deadshots.de/wp-content/uploads/2021/07/blank.png)
