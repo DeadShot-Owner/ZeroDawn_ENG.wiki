@@ -13,24 +13,41 @@
 * 5 planks
 * 15 nails
 ***
-
-**SIMPLE WINDOW KIT:** 10 planks and 2 metal hinges.
-
-**SIMPLE DOOR KIT:** 10 planks and 2 metal hinges.
-
-**SIMPLE GATE KIT:** 10 planks and 4 metal hinges.
-
-**SIMPLE FLOOR KIT:** 10 planks and 30 nails.
-
-**SIMPLE ROOF KIT:** 10 planks and 30 nails.
-
-**SIMPLE WOOD PILLAR KIT:** 1 log and 10 nails.
-
-**SIMPLE HALF PILLAR KIT (x2):** 1 log and 10 nails.
-
-**SIMPLE STAIRCASE KIT:** 1 staircase attachment and 1 simple floor kit.
-
-**SIMPLE STAIRCASE ATTACHMENT:** 10 planks and 10 wall brackets.
+**SIMPLE WINDOW KIT:** 
+10 planks and 2 metal hinges
+***
+**SIMPLE DOOR KIT:** 
+* 10 planks
+* 2 metal hinges
+***
+**SIMPLE GATE KIT:** 
+* 10 planks
+* 4 metal hinges
+***
+**SIMPLE FLOOR KIT:** 
+* 10 planks
+* 30 nails
+***
+**SIMPLE ROOF KIT:** 
+* 10 planks
+* 30 nails
+***
+**SIMPLE WOOD PILLAR KIT:** 
+* 1 log
+* 10 nails
+***
+**SIMPLE HALF PILLAR KIT (x2):** 
+* 1 log
+* 10 nails
+***
+**SIMPLE STAIRCASE KIT:** 
+* 1 staircase attachment
+* 1 simple floor kit
+***
+**SIMPLE STAIRCASE ATTACHMENT:** 
+* 10 planks
+* 10 wall brackets
+***
 
 * NOTE: After placing a kit, you need to build the part with a hammer or hatchet.
 
