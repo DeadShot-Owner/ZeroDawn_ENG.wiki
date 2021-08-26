@@ -25,12 +25,14 @@
 
 **SIMPLE STAIRCASE KIT:** 1 staircase attachment and 1 simple floor kit.
 
-**SIMPLE STAIRCASE ATTACHMENT: **10 planks and 10 wall brackets.
+**SIMPLE STAIRCASE ATTACHMENT:** 10 planks and 10 wall brackets.
 
 * NOTE: After placing a kit, you need to build the part with a hammer or hatchet.
 
+***
 
 # REINFORCEMENTS / ATTACHMENTS:
+
 ## Parts can be upgraded with reinforcements to add an extra layer of defense. Barbed wire, camonets, flashlights and xmas lights can also be attached to certain parts.
 
 **WALL:**
