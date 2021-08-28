@@ -26,8 +26,9 @@ The above rules apply, in addition:
 * multiaccounts are not allowed.
 
 ***
-# Listening to the radio on the server 
-Who disturbs the others at the Trader by listening to music and continues to listen to music even after the request to turn it off, the radio will be taken off by an admin and if this happens more often, the radios will be removed completely. You can listen to music during your loot tours or when you are on the road with the car. Please be considerate!
+# Trader
+* At the Trader you must make sure that the cars are parked in such a way that they do not interfere with other players.
+* Helicopters must be parked on the HeliPad that has been set up.
 
 ***
 
